@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #F2F0E9;
+  --foreground: #2A2F35;
 }
 
 @theme inline {
@@ -10,6 +10,15 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  
+  /* Alexandros Color Palette */
+  --color-obsidian: #F2F0E9;
+  --color-stone: #E6E2D6;
+  --color-marble: #2A2F35;
+  --color-gold: #9C7C38;
+  --color-tyrian: #66023C;
+  --color-verdigris: #3A5A4A;
+  --color-oxide: #8B2E2E;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -22,5 +31,21 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Space Mono', monospace;
+}
+
+/* Inset Carved Look for Light Stone */
+.text-carved {
+  text-shadow: 
+    1px 1px 0 rgba(255, 255, 255, 0.5),
+    -1px -1px 0 rgba(0, 0, 0, 0.2);
+}
+
+@supports (font-variation-settings: normal) {
+  .font-serif {
+    font-family: 'Cinzel', serif;
+  }
+  .font-mono {
+    font-family: 'Space Mono', monospace;
+  }
 }
